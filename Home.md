@@ -4,14 +4,14 @@ Video- und Audio-Spur in ein HTML5-kompatibles Format transkodieren
 
 grundsaetzlich ist der Aufbau wie folgt,
 die Reihenfolge der Optionen ist unwichtig
-  
-  /cifs/tmp/Film2MP4.sh [Option] -q [Filmname] -z [Neuer_Filmname.mp4]
-  /cifs/tmp/Film2MP4.sh -q [Filmname] -z [Neuer_Filmname.mp4] [Option]
+
+    
+    /cifs/tmp/Film2MP4.sh [Option] -q [Filmname] -z [Neuer_Filmname.mp4]
+    /cifs/tmp/Film2MP4.sh -q [Filmname] -z [Neuer_Filmname.mp4] [Option]
 
 ein Beispiel mit minimaler Anzahl an Parametern
 
-  
-  /cifs/tmp/Film2MP4.sh -q Film.avi -z Film.mp4
+    /cifs/tmp/Film2MP4.sh -q Film.avi -z Film.mp4
 
 ein Beispiel, bei dem auch die erste Untertitelspur (Zählweise beginnt mit 0!) mit übernommen wird
 
