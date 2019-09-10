@@ -90,7 +90,7 @@ dann könnte das zum Beispiel so gemacht werden:
 
 ## Untertitel
 
-Leider kann ffmpeg nur Untertitel verarbeiten, die auch am Anfang der Video-Datei beginnen.
+Leider kann ffmpeg nur Untertitelspuren verarbeiten, die auch am Anfang der Video-Datei beginnen.
 Der Film "Avengers 4 - Endgame" aus dem "Marvel Cinematic Universe" enthält auf der DVD 6 Untertitelspuren
 von den 4 erst nach ca. 6,5 Sekunden, eine nach über 19 Minuten und eine erst nach über 52 Minuten beginnt.
 Von diesem Film kann ffmpeg nicht eine einzige Untertitelspur verarbeiten und somit auch dieses Skript nicht.
